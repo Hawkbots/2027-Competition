@@ -1,0 +1,6 @@
+# Development tools for this repo. Run `mise install` to set them up.
+# https://mise.jdx.dev
+
+[tools]
+# WPILib 2027 requires Java 25. Gradle is not listed because WPILib projects use the ./gradlew wrapper.
+java = "temurin-25"
